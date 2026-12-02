@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@400;600&display=swap" rel="stylesheet">
   <style>
-    /* بی‌کودک: فایل رو کنار index.html بذار با اسم BKoodak.woff2 (یا ttf) تا خودکار لود بشه */
+  
     @font-face {
       font-family: "BKoodak";
       src: local("B Koodak"), local("BKoodak"),
@@ -36,7 +36,7 @@
       background: linear-gradient(160deg, #ffffff 0%, #fff1f8 48%, #ffdbeb 100%) fixed;
     }
 
-    /* آسمان و افکت‌ها */
+  
     #sky, #fx { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
     #sky { z-index: 0; }
     #fx { z-index: 50; }
@@ -50,7 +50,7 @@
     @keyframes drift2 { to { transform: translate(180px, -120px) scale(1.15); } }
     @keyframes drift3 { to { transform: translate(-160px, -90px) scale(1.3); } }
 
-    /* شمارنده بازدیدکننده: همیشه ثابت گوشه صفحه */
+  
     .visitor-badge {
       position: fixed; top: 14px; left: 14px; z-index: 60;
       display: flex; align-items: center; gap: 8px; padding: 9px 16px;
@@ -65,7 +65,7 @@
     .reveal { opacity: 0; transform: translateY(20px); animation: rise .85s var(--d, 0s) cubic-bezier(.2,.8,.2,1) forwards; }
     @keyframes rise { to { opacity: 1; transform: none; } }
 
-    /* کارت اصلی با تیلت سه‌بعدی */
+  
     .card {
       --rx: 0deg; --ry: 0deg; --mx: 50%; --my: 30%;
       position: relative; text-align: center; padding: 38px 28px 30px; overflow: hidden;
@@ -79,7 +79,7 @@
       background: radial-gradient(circle at var(--mx) var(--my), rgba(255,95,162,.1), transparent 46%);
     }
 
-    /* چشم‌های فضول */
+  
     .eyes-wrap { position: relative; margin-bottom: 20px; }
     .eyes { display: flex; justify-content: center; gap: 12px; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
     .eyes.tickled { animation: tickle .9s ease-in-out; }
@@ -128,7 +128,7 @@
     .sub { font-size: 20px; color: var(--pink); margin: 0 0 14px; min-height: 1.8em; }
     .copy { font-size: 17px; line-height: 2; color: var(--muted); margin: 0 0 24px; }
 
-    /* اعلان ارسال آیدی */
+    
     .notice { padding: 14px 18px 16px; border-radius: 20px; background: var(--blush); border: 1.5px solid var(--line); }
     .n-row { display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 18px; color: #a23a6d; }
     .n-row em { font-style: normal; color: var(--pink); min-width: 3.2ch; }
@@ -139,7 +139,7 @@
     .notice.done { animation: pulse 1.2s ease-out 1; }
     @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(255,95,162,.45); } 100% { box-shadow: 0 0 0 22px rgba(255,95,162,0); } }
 
-    /* دکمه شوخی */
+    
     .prank {
       margin-top: 16px; width: 100%; padding: 14px 18px; border: 0; border-radius: 16px; cursor: pointer;
       font-family: var(--body); font-size: 17px; color: #fff;
@@ -150,7 +150,7 @@
     .prank:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 18px 30px -10px rgba(255,79,154,.85); }
     .prank:disabled { cursor: default; background: var(--blush); color: #a23a6d; box-shadow: inset 0 0 0 1.5px var(--pink); }
 
-    /* دعوت به دیسکورد */
+
     .invite {
       display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 20px; border-radius: 26px;
       background: #fff; border: 1.5px solid var(--line); box-shadow: 0 20px 44px -26px rgba(255,95,162,.45);
@@ -171,7 +171,7 @@
 
     button:focus-visible, .link:focus-visible { outline: 3px solid #ffb703; outline-offset: 3px; }
 
-    /* ورود: اسم، سوال‌ها، جواب‌های شوخی */
+
     #app { display: none; }
     #gate { transition: opacity .4s ease, transform .4s ease; }
     #gate.leaving { opacity: 0; transform: translateY(-14px); pointer-events: none; }
@@ -227,7 +227,7 @@
     .g-next { opacity: 0; animation: ansIn .55s var(--d, 0s) forwards; }
     @keyframes ansIn { to { opacity: 1; transform: none; } }
 
-    /* اعلان دوستی (شوخی) */
+  
     .toast {
       position: fixed; top: 66px; left: 50%; z-index: 70; width: min(92vw, 380px);
       display: flex; align-items: center; gap: 12px; padding: 12px 14px;
@@ -364,7 +364,7 @@
     var rand = function (a, b) { return a + Math.random() * (b - a); };
     var fa = function (n) { return Number(n).toLocaleString("fa-IR"); };
 
-    /* ---------- بوم‌ها ---------- */
+  
     var sky = $("#sky"), fx = $("#fx");
     var sctx = sky.getContext("2d"), fctx = fx.getContext("2d");
     var W = 0, H = 0, stars = [];
@@ -386,7 +386,7 @@
     window.addEventListener("resize", resize);
     resize();
 
-    /* ---------- ستاره‌های دنباله‌دار ---------- */
+  
     var shooters = [], dust = [], nextShoot = 900;
     var palette = [[255, 95, 162], [255, 140, 192], [255, 184, 100], [196, 140, 255]];
 
@@ -432,7 +432,7 @@
         rg.addColorStop(.3, "rgba(" + c[0] + "," + c[1] + "," + c[2] + "," + al * .9 + ")");
         rg.addColorStop(1, "rgba(" + c[0] + "," + c[1] + "," + c[2] + ",0)");
         sctx.fillStyle = rg; sctx.beginPath(); sctx.arc(h.x, h.y, 14, 0, 6.2832); sctx.fill();
-        // گرد درخشان پشت ستاره
+    
         if (Math.random() < .75) {
           var off = rand(8, h.len * .75);
           dust.push({ x: h.x - ux * off + rand(-3, 3), y: h.y - uy * off + rand(-3, 3), r: rand(.7, 1.9), life: 0, ttl: rand(450, 900), col: c });
@@ -448,7 +448,7 @@
       sctx.globalAlpha = 1;
     }
 
-    /* ---------- جرقه‌ها و کانفتی ---------- */
+
     var parts = [];
     var glyphs = ["✦", "♥", "✧", "★", "♥"];
     var fcols = ["#ff5fa2", "#ff8cc0", "#ffb84d", "#b98aff", "#ff7a9a", "#ffa97f"];
@@ -495,7 +495,7 @@
     }
     requestAnimationFrame(frame);
 
-    /* ---------- چشم‌ها ---------- */
+
     var eyesEl = $("#eyes"), pupils = Array.prototype.slice.call(document.querySelectorAll(".pupil"));
     var lastMove = 0;
     function look(x, y) {
@@ -511,7 +511,7 @@
       if (!reduce && Date.now() - lastMove > 3000) look(rand(0, W), rand(0, H));
     }, 2200);
 
-    /* ---------- تیلت کارت ---------- */
+
     var card = $("#card");
     function tilt(x, y) {
       if (reduce || !card.offsetWidth) return;
@@ -528,7 +528,6 @@
       card.style.setProperty("--mx", "50%"); card.style.setProperty("--my", "30%");
     }
 
-    /* ---------- دکمه شوخی ---------- */
     var btn = $("#prankButton");
     btn.addEventListener("click", function () {
       btn.textContent = "دیگه کار از کار گذشته، آیدیتو دارم خنگ 😂";
@@ -537,7 +536,7 @@
       if (!reduce) { var r = btn.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height / 2); }
     });
 
-    /* ---------- قلقلک چشم‌ها: سه بار پشت هم کلیک ---------- */
+  
     var bubble = $("#bubble"), tk = 0, tkT = 0, bubbleTimer = 0;
     eyesEl.addEventListener("click", function () {
       var now = Date.now();
@@ -555,7 +554,7 @@
       bubbleTimer = setTimeout(function () { bubble.classList.remove("show"); eyesEl.classList.remove("tickled"); }, 2300);
     });
 
-    /* ---------- اعلان دوستی شوخی ---------- */
+    
     var toast = $("#toast"), toastShown = false;
     function showToast() {
       if (toastShown) return;
@@ -570,7 +569,7 @@
       setTimeout(function () { toast.classList.remove("show"); }, 2800);
     });
 
-    /* ---------- رویداد اشاره‌گر ---------- */
+    
     var lx = -99, ly = -99;
     window.addEventListener("pointermove", function (e) {
       var x = e.clientX, y = e.clientY;
@@ -581,7 +580,7 @@
     document.addEventListener("pointerleave", untilt);
     window.addEventListener("blur", untilt);
 
-    /* ---------- شروع صفحه‌ی اصلی بعد از ورود ---------- */
+  
     function startShow(userName) {
       // تایپ زیرعنوان
       var subEl = $("#sub"), subText = subEl.textContent;
@@ -594,10 +593,10 @@
         }, 1200);
       }
 
-      // پیام اعلان دوستی با اسم بازدیدکننده
+    
       $("#toastMsg").textContent = "آرزو می‌خواد باهات دوست بشه " + userName + " جان 🎀";
 
-      // ارسال آیدی (فیک)
+      
       var notice = $("#notice"), nText = $("#nText"), nPct = $("#nPct"), fill = $("#barFill");
       var doneText = "آیدی دیسکوردت برام ارسال شد☺️";
       nText.textContent = doneText;
@@ -620,7 +619,7 @@
       }
     }
 
-    /* ---------- ورود: اسم، سوال‌ها، جواب‌های شوخی ---------- */
+
     var gate = $("#gate"), appEl = $("#app");
     var nameInput = $("#nameInput"), nameBtn = $("#nameBtn");
     var optsEl = $("#opts"), qBtn = $("#qBtn"), answersEl = $("#answers"), goBtn = $("#goBtn");
@@ -644,7 +643,7 @@
       nameBtn.disabled = nameInput.value.trim().length < 1;
     });
 
-    // بدون <form> تا توی پیش‌نمایش‌های محدود هم کار کنه
+  
     function enterName() {
       var v = nameInput.value.trim().slice(0, 20);
       if (!v) return;
@@ -688,7 +687,7 @@
       }, reduce ? 0 : 420);
     });
 
-    /* ---------- شمارنده بازدیدکننده ---------- */
+    
     var KEY = "visitors", NS = "discord-fozool-prank-v2", BASE = 30;
     var out = $("#visitorCount");
     var seen = false;
